@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by National Bank of the Republic of Belarus — 30 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by National Bank of the Republic of Belarus — 30 rates. Updated 2026-12-21.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | BYN | reference | 0.82835 |
-| AMD | BYN | reference | 0.0084292 |
-| AUD | BYN | reference | 1.9521 |
-| BRL | BYN | reference | 0.52741 |
-| CAD | BYN | reference | 2.1047 |
-| CHF | BYN | reference | 3.5011 |
-| CNY | BYN | reference | 0.45408 |
-| CZK | BYN | reference | 0.132911 |
-| DKK | BYN | reference | 0.43546 |
-| EUR | BYN | reference | 3.2553 |
-| GBP | BYN | reference | 3.8884 |
-| INR | BYN | reference | 0.032947 |
-| IRR | BYN | reference | 0.0000015 |
-| ISK | BYN | reference | 0.023905 |
-| JPY | BYN | reference | 0.018784 |
-| KGS | BYN | reference | 0.034787 |
-| KWD | BYN | reference | 9.8291 |
-| KZT | BYN | reference | 0.0065661 |
-| MDL | BYN | reference | 0.16352 |
-| NOK | BYN | reference | 0.30217 |
-| NZD | BYN | reference | 1.618 |
-| PLN | BYN | reference | 0.73133 |
-| RUB | BYN | reference | 0.036622 |
-| SEK | BYN | reference | 0.28729 |
-| SGD | BYN | reference | 2.335 |
-| TRY | BYN | reference | 0.05929 |
-| UAH | BYN | reference | 0.066919 |
-| USD | BYN | reference | 3.0421 |
-| VND | BYN | reference | 0.000116477 |
-| XDR | BYN | reference | 4.04 |
+| AED | BYN | reference | 0.82693 |
+| AMD | BYN | reference | 0.0085067 |
+| AUD | BYN | reference | 1.9647 |
+| BRL | BYN | reference | 0.5355 |
+| CAD | BYN | reference | 2.1038 |
+| CHF | BYN | reference | 3.5034 |
+| CNY | BYN | reference | 0.45264 |
+| CZK | BYN | reference | 0.132948 |
+| DKK | BYN | reference | 0.43578 |
+| EUR | BYN | reference | 3.258 |
+| GBP | BYN | reference | 3.8857 |
+| INR | BYN | reference | 0.032895 |
+| IRR | BYN | reference | 0.000001494 |
+| ISK | BYN | reference | 0.023883 |
+| JPY | BYN | reference | 0.018808 |
+| KGS | BYN | reference | 0.034728 |
+| KWD | BYN | reference | 9.7119 |
+| KZT | BYN | reference | 0.0065553 |
+| MDL | BYN | reference | 0.1632 |
+| NOK | BYN | reference | 0.30386 |
+| NZD | BYN | reference | 1.6269 |
+| PLN | BYN | reference | 0.73308 |
+| RUB | BYN | reference | 0.03661 |
+| SEK | BYN | reference | 0.2884 |
+| SGD | BYN | reference | 2.3336 |
+| TRY | BYN | reference | 0.05906 |
+| UAH | BYN | reference | 0.067342 |
+| USD | BYN | reference | 3.0369 |
+| VND | BYN | reference | 0.000116521 |
+| XDR | BYN | reference | 4.0327 |
 
 </details>
 

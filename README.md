@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by National Bank of the Republic of Belarus — 30 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-25 by National Bank of the Republic of Belarus — 30 rates. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
